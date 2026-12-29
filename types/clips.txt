@@ -1,0 +1,7 @@
+guppy_prop guppy2.mp4 66 10 600:410:680:110
+dc8_to dc8.mp4 11.5 11
+b777_ocean b777_nasa.mp4 260 11
+b777_cloud b777_nasa.mp4 158 12
+b777_close b777_nasa.mp4 134 12
+sca_to sca.mp4 27 8 560:420:120:15
+x59_fly x59.mp4 113 11

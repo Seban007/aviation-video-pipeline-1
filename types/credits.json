@@ -1,0 +1,548 @@
+{
+ "isl_loganair": {
+  "source": "Flickr",
+  "title": "G-BJOP BN-2 Islander Loganair",
+  "author": "Mark Harkin",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/markyharky/10564205093"
+ },
+ "isl_grass": {
+  "source": "Flickr",
+  "title": "Britten Norman Islanders",
+  "author": "Jane Peters",
+  "license": "CC0 1.0",
+  "url": "https://www.flickr.com/photos/janepeters/68715279"
+ },
+ "isl_close": {
+  "source": "Flickr",
+  "title": "Britten-Norman",
+  "author": "SDASM Archives",
+  "license": "No known copyright restrictions",
+  "url": "https://www.flickr.com/photos/sdasmarchives/4824398570"
+ },
+ "papa_sign": {
+  "source": "Flickr",
+  "title": "Papa Westray",
+  "author": "John W. Schulze",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/gruenemann/14534715693"
+ },
+ "westray_sea": {
+  "source": "Flickr",
+  "title": "Approaching Westray",
+  "author": "Reading Tom",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/16801915@N06/14168600569"
+ },
+ "westray_land": {
+  "source": "Flickr",
+  "title": "Loch of Burness",
+  "author": "Reading Tom",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/16801915@N06/51480417939"
+ },
+ "to_land": {
+  "source": "Flickr",
+  "title": "Twin Otter",
+  "author": "Tony Hisgett",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/hisgett/2321832741"
+ },
+ "to_water": {
+  "source": "Flickr",
+  "title": "Our plane",
+  "author": "Tony Hisgett",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/hisgett/369115966"
+ },
+ "mv_takeoff": {
+  "source": "Flickr",
+  "title": "Maldives seaplane",
+  "author": "Simon_sees",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/39551170@N02/17842483930"
+ },
+ "mv_dock": {
+  "source": "Flickr",
+  "title": "Maldives seaplane",
+  "author": "Travelbag Ltd",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/98585738@N07/9237080791"
+ },
+ "mv_close": {
+  "source": "Flickr",
+  "title": "TMA Twin Otter Seaplane",
+  "author": "Simon_sees",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/39551170@N02/33987646961"
+ },
+ "mv_aerial": {
+  "source": "Flickr",
+  "title": "Flying around",
+  "author": "Nattu",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/nattu/4406985500"
+ },
+ "mv_view": {
+  "source": "Flickr",
+  "title": "Maldives view from seaplane",
+  "author": "Travelbag Ltd",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/98585738@N07/9237071917"
+ },
+ "mv_palm": {
+  "source": "Flickr",
+  "title": "Trans Maldivian Airways Twin Otter Seaplane",
+  "author": "Simon_sees",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/39551170@N02/27308595050"
+ },
+ "mv_cockpit": {
+  "source": "Flickr",
+  "title": "Trans Maldivian airways Twin Otter Sea Plane on Finals",
+  "author": "Simon_sees",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/39551170@N02/27507417301"
+ },
+ "atr_fly": {
+  "source": "Flickr",
+  "title": "The regional runabout",
+  "author": "Cityswift",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/cityswift/51289848125"
+ },
+ "atr_ground": {
+  "source": "Flickr",
+  "title": "Regional Gemstone",
+  "author": "Cityswift",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/cityswift/51916099795"
+ },
+ "atr_cockpit": {
+  "source": "Flickr",
+  "title": "View from 3rd seat in the cockpit...",
+  "author": "Stig Nygaard",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/stignygaard/52280795060"
+ },
+ "atr_prop": {
+  "source": "Flickr",
+  "title": "El avi\u00f3n de las h\u00e9lices derretidas...",
+  "author": "Enrique Dans",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/edans/2615222207"
+ },
+ "tp_cutaway": {
+  "source": "Flickr",
+  "title": "Rolls Royce Dart turboprop engine",
+  "author": "Chris Rycroft",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/193316968@N06/53353755855"
+ },
+ "tp_engine": {
+  "source": "Flickr",
+  "title": "Reverse flow turboshaft engine.",
+  "author": "Les Chatfield",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/elsie/24905079980"
+ },
+ "e175_fly": {
+  "source": "Flickr",
+  "title": "American Eagle Embraer E175 Coming in For a Landing",
+  "author": "John Brighenti",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/alchemist_x/50178347802"
+ },
+ "e175_delta": {
+  "source": "Flickr",
+  "title": "Delta Connection Embraer EDJ 175 Landing at IAH 1806101715",
+  "author": "Patrick Feller",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/nakrnsm/41414408060"
+ },
+ "e175_gate": {
+  "source": "Flickr",
+  "title": "United E175 in Hartford",
+  "author": "airbus777",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/erussell1984/50356751952"
+ },
+ "b737_sw": {
+  "source": "Flickr",
+  "title": "N799SW - Boeing 737-7Q8 - Southwest Airlines",
+  "author": "Colin Brown",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/cb-aviation-photography/51645181011"
+ },
+ "a320_spirit": {
+  "source": "Flickr",
+  "title": "N903NK - Airbus A320-271N - Spirit Airlines",
+  "author": "Colin Brown",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/cb-aviation-photography/48766557398"
+ },
+ "a320_lh": {
+  "source": "Flickr",
+  "title": "Airbus A320-200",
+  "author": "Bartlomiej Mostek",
+  "license": "CC0 1.0",
+  "url": "https://www.flickr.com/photos/barteq24/33913369480"
+ },
+ "b737_belly": {
+  "source": "Flickr",
+  "title": "N570WN",
+  "author": "Chris Taylor",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/130115872@N08/28700562965"
+ },
+ "a320_ramp": {
+  "source": "Flickr",
+  "title": "OE-IKW Avolon Airbus A320-232  and 4L-TGN - Boeing 737-7BK - Georgian Airways  Kemble",
+  "author": "Steve Knight",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/kitmasterbloke/50506482538"
+ },
+ "a321_fly": {
+  "source": "Flickr",
+  "title": "Airbus A321neo",
+  "author": "Clemens Vasters",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/clemensv/35121126000"
+ },
+ "a321_nose": {
+  "source": "Flickr",
+  "title": "Airbus A321 - Iberia",
+  "author": "Mike McBey",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/158652122@N02/32823779598"
+ },
+ "iberia": {
+  "source": "Flickr",
+  "title": "Airbus A321 - Iberia",
+  "author": "Mike McBey",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/158652122@N02/32823779598"
+ },
+ "dc10_klm": {
+  "source": "Flickr",
+  "title": "Douglas DC-10-30 cn 46555 PH-DTF KLM Guayaquil Aug74 [RJF]",
+  "author": "SDASM Archives",
+  "license": "No known copyright restrictions",
+  "url": "https://www.flickr.com/photos/sdasmarchives/21604725099"
+ },
+ "dc10_aa": {
+  "source": "Flickr",
+  "title": "Douglas DC-10 N111AA",
+  "author": "SDASM Archives",
+  "license": "No known copyright restrictions",
+  "url": "https://www.flickr.com/photos/sdasmarchives/4824063113"
+ },
+ "tristar_tail": {
+  "source": "Flickr",
+  "title": "Lockheed L-1011 TriStar N31019",
+  "author": "Eric Friedebach",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/friedebach/50867032281"
+ },
+ "tristar_fly": {
+  "source": "Flickr",
+  "title": "Lockheed Tristar",
+  "author": "Ronnie Macdonald",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/ronmacphotos/9425575462"
+ },
+ "b777x": {
+  "source": "Flickr",
+  "title": "Boeing 777 X",
+  "author": "Olivier CABARET",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/oliviercabaret/52988573926"
+ },
+ "b777_ua": {
+  "source": "Flickr",
+  "title": "N225UA - Boeing 777-222(ER) - United Airlines",
+  "author": "Colin Brown",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/cb-aviation-photography/49148100548"
+ },
+ "ge90": {
+  "source": "Flickr",
+  "title": "GE90 115B Boeing 777 Engine",
+  "author": "Jun Seita",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/jseita/16808010478"
+ },
+ "ge9x_person": {
+  "source": "Flickr",
+  "title": "The worlds most powerful engine (World record holder!)",
+  "author": "Dysanovic",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/dysanovic/2678713012"
+ },
+ "b787_lot": {
+  "source": "Flickr",
+  "title": "Boeing 787-8 Dreamliner",
+  "author": "Bartlomiej Mostek",
+  "license": "CC0 1.0",
+  "url": "https://www.flickr.com/photos/barteq24/34558551906"
+ },
+ "b787_va": {
+  "source": "Flickr",
+  "title": "G-VZIG - Boeing 787-9 Dreamliner - Virgin Atlantic",
+  "author": "Colin Brown",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/cb-aviation-photography/46827582575"
+ },
+ "a350_side": {
+  "source": "Flickr",
+  "title": "Airbus A350 XWB",
+  "author": "Joao Carlos Medau",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/medau/14833062076"
+ },
+ "cargo_load": {
+  "source": "Flickr",
+  "title": "Lufthansa A330-343, D-AIKG, Named Ludwigsburg",
+  "author": "Charles",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/charles79/4583015076"
+ },
+ "b747_sdasm": {
+  "source": "Flickr",
+  "title": "Boeing, 747",
+  "author": "SDASM Archives",
+  "license": "No known copyright restrictions",
+  "url": "https://www.flickr.com/photos/sdasmarchives/6925191166"
+ },
+ "b747_qantas": {
+  "source": "Flickr",
+  "title": "VH-OJM - Boeing 747-438 - Qantas",
+  "author": "Colin Brown",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/cb-aviation-photography/36553082012"
+ },
+ "b747_elal": {
+  "source": "Flickr",
+  "title": "Boeing 747-400",
+  "author": "Bartlomiej Mostek",
+  "license": "CC0 1.0",
+  "url": "https://www.flickr.com/photos/barteq24/34284047876"
+ },
+ "b747f_nose": {
+  "source": "Flickr",
+  "title": "Big mouth",
+  "author": "Cityswift",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/cityswift/50162261181"
+ },
+ "b747f_nose2": {
+  "source": "Flickr",
+  "title": "Jumbo Jeep",
+  "author": "Cityswift",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/cityswift/50522833498"
+ },
+ "b747_lounge": {
+  "source": "Flickr",
+  "title": "Upper Deck Lounge Boeing 747-100",
+  "author": "Clemens Vasters",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/clemensv/11735580053"
+ },
+ "a3501000": {
+  "source": "Flickr",
+  "title": "Airbus A350-1000",
+  "author": "Clemens Vasters",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/clemensv/35340566641"
+ },
+ "a3501000_b": {
+  "source": "Flickr",
+  "title": "F-WMIL - Airbus A350-1000 - Airbus",
+  "author": "Dylan Agbagni",
+  "license": "CC0 1.0",
+  "url": "https://www.flickr.com/photos/dylan33/47417086902"
+ },
+ "catalina": {
+  "source": "Flickr",
+  "title": "VH-EAX, a Qantas Catalina Flying Boat",
+  "author": "State Library of Queensland",
+  "license": "No known copyright restrictions",
+  "url": "https://www.flickr.com/photos/statelibraryqueensland/40593835423"
+ },
+ "global_fly": {
+  "source": "Flickr",
+  "title": "Bombardier Global Express T7-KIA",
+  "author": "Arthur CHI YEN",
+  "license": "CC0 1.0",
+  "url": "https://www.flickr.com/photos/158570150@N03/50657003217"
+ },
+ "global_climb": {
+  "source": "Flickr",
+  "title": "Bombardier Global 5000",
+  "author": "Ronnie Macdonald",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/ronmacphotos/35460498463"
+ },
+ "global_door": {
+  "source": "Flickr",
+  "title": "Bombardier Global 6000",
+  "author": "Dylan Agbagni",
+  "license": "CC0 1.0",
+  "url": "https://www.flickr.com/photos/dylan33/48042223536"
+ },
+ "bizjet": {
+  "source": "Flickr",
+  "title": "Business jet on final approach",
+  "author": "Greg Bishop",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/konabish/14860356398"
+ },
+ "conc_ba": {
+  "source": "Flickr",
+  "title": "Concorde",
+  "author": "Kevin McCarthy",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/kevin1024/71262003"
+ },
+ "conc_af": {
+  "source": "Flickr",
+  "title": "Concorde",
+  "author": "flightlog",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/flightlog/9610294914"
+ },
+ "conc_nose": {
+  "source": "Flickr",
+  "title": "concorde",
+  "author": "yamada tarou",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/pen_air/3974303109"
+ },
+ "conc_seats": {
+  "source": "Flickr",
+  "title": "Concorde (15)",
+  "author": "techboy_t",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/24888533@N02/15209271847"
+ },
+ "conc_tail": {
+  "source": "Flickr",
+  "title": "Concorde 202, G-BBDG",
+  "author": "Mike McBey",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/158652122@N02/46711928555"
+ },
+ "conc_sunset": {
+  "source": "Flickr",
+  "title": "The second sunset of the day - at 56,000 feet",
+  "author": "Mike McBey",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/158652122@N02/50643022957"
+ },
+ "bwb_model": {
+  "source": "Flickr",
+  "title": "Boeing Blended Wing Body Concept Model",
+  "author": "Clemens Vasters",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/clemensv/26659038874"
+ },
+ "bwb_dlr": {
+  "source": "Flickr",
+  "title": "Blended Wing Body",
+  "author": "DLR German Aerospace Center",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/dlr_de/14042680387"
+ },
+ "window": {
+  "source": "Flickr",
+  "title": "Window-seat view",
+  "author": "Laura Gilchrist",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/gilchristlaura/29773553842"
+ },
+ "x48b": {
+  "source": "NASA",
+  "title": "The X-48B Blended Wing Body research aircraft banks smartly in this Block 2 flight phase image",
+  "author": "NASA",
+  "license": "Public domain (NASA)",
+  "url": "https://images.nasa.gov/details/ED08-0092-02"
+ },
+ "x48c": {
+  "source": "NASA",
+  "title": "X-48C Hybrid - Blended Wing Body Demonstrator",
+  "author": "NASA",
+  "license": "Public domain (NASA)",
+  "url": "https://images.nasa.gov/details/ED13-0057-41"
+ },
+ "x48b_fly": {
+  "source": "NASA",
+  "title": "Boeing's sub-scale X-48B Blended Wing Body aircraft flies over the edge of Rogers Dry Lake at Edwards Air Force Base during its fifth flight on Aug. 14, 2007",
+  "author": "NASA",
+  "license": "Public domain (NASA)",
+  "url": "https://images.nasa.gov/details/ED07-0192-06"
+ },
+ "a380_fly": {
+  "source": "Flickr",
+  "title": "EGLF - Airbus A380",
+  "author": "Steve Lynes",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/lynothehammer/48790395212"
+ },
+ "a380_stairs": {
+  "source": "Flickr",
+  "title": "Cabin cruising",
+  "author": "Cityswift",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/cityswift/51740095673"
+ },
+ "guppy_prop": {
+  "source": "NASA Image and Video Library (video)",
+  "title": "NASA's Super Guppy Delivers SLS Rocket Test Hardware to Marshall",
+  "author": "NASA",
+  "license": "Public domain (NASA)",
+  "url": "https://images.nasa.gov/details/MSFC_MSA_STA_Super_Guppy_B_roll_2022_CC"
+ },
+ "dc8_to": {
+  "source": "NASA Image and Video Library (video)",
+  "title": "OLYMPEX DC-8 Taking Off",
+  "author": "NASA",
+  "license": "Public domain (NASA)",
+  "url": "https://images.nasa.gov/details/GSFC_20151113_OLYMPEX_m12060_DC8_TakeOff"
+ },
+ "b777_ocean": {
+  "source": "NASA Image and Video Library (video)",
+  "title": "JSC Aerial Video of the B777 Returning to Langley",
+  "author": "NASA",
+  "license": "Public domain (NASA)",
+  "url": "https://images.nasa.gov/details/LRC_2026_B8_V_777_Returns_New_Paint_08112026_V0002217"
+ },
+ "b777_cloud": {
+  "source": "NASA Image and Video Library (video)",
+  "title": "JSC Aerial Video of the B777 Returning to Langley",
+  "author": "NASA",
+  "license": "Public domain (NASA)",
+  "url": "https://images.nasa.gov/details/LRC_2026_B8_V_777_Returns_New_Paint_08112026_V0002217"
+ },
+ "b777_close": {
+  "source": "NASA Image and Video Library (video)",
+  "title": "JSC Aerial Video of the B777 Returning to Langley",
+  "author": "NASA",
+  "license": "Public domain (NASA)",
+  "url": "https://images.nasa.gov/details/LRC_2026_B8_V_777_Returns_New_Paint_08112026_V0002217"
+ },
+ "sca_to": {
+  "source": "NASA Image and Video Library (video)",
+  "title": "KSC-09-S-00059 (Shuttle Carrier Aircraft ferry flight)",
+  "author": "NASA",
+  "license": "Public domain (NASA)",
+  "url": "https://images.nasa.gov/details/ksc_060509_sts125_ferryflight1"
+ },
+ "x59_fly": {
+  "source": "NASA Image and Video Library (video)",
+  "title": "X-59 First Flight B-Roll",
+  "author": "NASA",
+  "license": "Public domain (NASA)",
+  "url": "https://images.nasa.gov/details/AFRC-2025-14544-X-59_First_Flight_4K_MEDIA_BROLL_v4_10-28-25"
+ }
+}

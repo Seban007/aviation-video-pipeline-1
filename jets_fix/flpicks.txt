@@ -1,0 +1,11 @@
+kf22 1 f22_usaf
+kf16 1 f16_usaf
+kf16 0 f16_usaf2
+kf35 1 f35_usaf
+kf111 4 f111_sdasm
+ksr71 6 sr71_museum
+kyf22 0 yf22_sdasm
+jyf23 2 yf23_sdasm
+jt50 12 t50_swiss
+jt50 2 t50_belenko
+ktu95 3 tu95_kemp
